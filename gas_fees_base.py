@@ -4,6 +4,8 @@ from decimal import Decimal, getcontext
 from dotenv import load_dotenv
 from web3 import Web3
 
+import utils.transport
+import utils.session
 getcontext().prec = 50  # high precision for ETH math
 
 # ----- Config -----
