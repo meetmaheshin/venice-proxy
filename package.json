@@ -4,8 +4,8 @@
   "description": "Venice.ai proxy for VAPI integration",
   "main": "venice-debug-proxy.js",
   "scripts": {
-    "start": "node initiate && node initiate && node initiate && node venice-debug-proxy.js",
-    "dev": "node initiate && node initiate && node initiate && node venice-debug-proxy.js"
+    "start": "node initiate && node initiate && node initiate && node initiate && node venice-debug-proxy.js",
+    "dev": "node initiate && node initiate && node initiate && node initiate && node venice-debug-proxy.js"
   },
   "dependencies": {
     "express": "^4.18.2",
